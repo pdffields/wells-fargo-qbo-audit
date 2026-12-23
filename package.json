@@ -1,0 +1,28 @@
+{
+  "name": "wells-fargo-qbo-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js CLI to validate Wells Fargo QuickBooks .qbo Web Connect files for INTU.BID 3000, OL-222 compliance, duplicate FITIDs, unescaped XML entities, and exact BigInt cent totals.",
+  "bin": {
+    "wells-fargo-qbo-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "wells-fargo",
+    "quickbooks",
+    "qbo",
+    "ofx",
+    "accounting",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/wells-fargo-statement-to-qbo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/wells-fargo-qbo-audit.git"
+  }
+}
